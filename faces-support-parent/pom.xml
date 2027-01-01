@@ -74,8 +74,8 @@
     </sonar.coverage.jacoco.xmlReportPaths>
 
     <!-- dependency versions -->
-    <joinfaces.version>6.2.0</joinfaces.version>
-    <primefaces.version>15.0.20</primefaces.version>
+    <joinfaces.version>6.1.4</joinfaces.version>
+    <primefaces.version>15.0.21</primefaces.version>
 
     <!-- overwrite dependencies manged parent -->
     <commons-lang3.version>3.22.0</commons-lang3.version>
